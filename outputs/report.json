@@ -1,0 +1,65 @@
+{
+  "source": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/retailrocket/ecommerce-dataset/events.csv",
+    "sha256": "b605e916a9379585d4a0a3f3c76abe7e5be4ed178b73d969e89061a2340ae191",
+    "bytes": 33971694,
+    "raw_events": 2756101,
+    "deduplicated_events": 2755641
+  },
+  "holdout_start_utc": "2015-08-21T02:59:47.788000+00:00",
+  "holdout_view_sessions": 326290,
+  "holdout_stage_counts": {
+    "cart": 5914,
+    "sequential_purchase": 1861,
+    "purchase_after_view": 2183
+  },
+  "holdout_stage_rates": {
+    "view_to_cart": 0.01812498084526035,
+    "cart_to_sequential_purchase": 0.3146770375380453
+  },
+  "utc_daypart": [
+    {
+      "period": "00\u201305",
+      "sessions": 100142,
+      "cart": 1681,
+      "purchase": 462
+    },
+    {
+      "period": "06\u201311",
+      "sessions": 23103,
+      "cart": 358,
+      "purchase": 79
+    },
+    {
+      "period": "12\u201317",
+      "sessions": 78314,
+      "cart": 1524,
+      "purchase": 528
+    },
+    {
+      "period": "18\u201323",
+      "sessions": 124731,
+      "cart": 2351,
+      "purchase": 792
+    }
+  ],
+  "methods": {
+    "first_view_score": {
+      "ap": 0.015922594892326513,
+      "brier": 0.006628108314772199
+    },
+    "historical_rate": {
+      "ap": 0.0066903674645254225,
+      "brier": 0.006645802265274802
+    },
+    "item_history": {
+      "ap": 0.015460073135768759,
+      "brier": 0.00662361154455568
+    }
+  },
+  "monitoring": [
+    "event schema, duplicates and treatment of equal timestamps",
+    "weekly UTC daypart coverage and authenticated user share if available",
+    "watch experiment and instrumentation changes before attributing checkout friction"
+  ]
+}
